@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 300px; padding: 16px; font-family: -apple-system, sans-serif; background: #F5F5F7; }
+    .card { background: white; padding: 16px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    h3 { margin: 0 0 12px 0; font-size: 16px; }
+    button { 
+      width: 100%; padding: 10px; background: #0071E3; color: white; 
+      border: none; border-radius: 8px; cursor: pointer; font-weight: 500;
+    }
+    button:disabled { background: #ccc; }
+    .status { margin-top: 12px; font-size: 12px; text-align: center; color: #666; }
+    input { width: 100%; padding: 8px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h3>AI Tracker 收集器</h3>
+    <input type="text" id="userId" placeholder="您的 User ID (从设置页获取)">
+    <button id="collectBtn">收集当前页面</button>
+    <div id="status" class="status"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

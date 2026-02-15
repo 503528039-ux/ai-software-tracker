@@ -1,0 +1,6 @@
+import { createClient } from '@supabase/supabase-js'
+
+const supabaseUrl = localStorage.getItem('supabase_url') || ''
+const supabaseAnonKey = localStorage.getItem('supabase_anon_key') || ''
+
+export const supabase = createClient(supabaseUrl, supabaseAnonKey)

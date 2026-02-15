@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "AI Tracker Collector",
+  "version": "1.0",
+  "description": "一键收集 AI 软件资讯到您的看板",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
